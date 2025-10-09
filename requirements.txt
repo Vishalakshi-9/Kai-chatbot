@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+
+
+langchain-community==0.2.5
+langchain-core==0.2.9
+pydantic
+faiss-cpu
+sentence-transformers
+python-dotenv 
+requests      
